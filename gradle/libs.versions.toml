@@ -1,0 +1,27 @@
+[versions]
+# libraries
+annotations = "26.1.0"
+# mods
+forgelin             = "2.1.0.0"         # Forgelin Continuous 2.1.0.0
+codeChickenLib       = "3.2.3.358"       # Code Chicken Lib 3.2.3.358
+modularUI            = "3.0.6"           # Modular UI 2 3.1.5
+groovyScript         = "1.4.1"           # Groovy Script 1.4.1
+craftTweaker         = "1.12-4.1.20.700" # Craft Tweaker 2 API 4.1.20.700
+appliedEnergistics   = "6302098"         # Applied Energistics 2 UEL 0.56.7
+connectedTexturesMod = "2915363"         # Connected Textures Mod 1.0.2.31
+jei                  = "4.16.1.302"      # Just Enough Items 4.16.1.302
+theOneProbe          = "2667280"         # The One Probe 1.4.28
+
+[libraries]
+# libraries
+annotations          = { group = "org.jetbrains",                 name = "annotations",                     version.ref = "annotations"          }
+# mods
+forgelin             = { group = "io.github.chaosunity.forgelin", name = "Forgelin-Continuous",             version.ref = "forgelin"             }
+codeChickenLib       = { group = "codechicken",                   name = "codechickenlib",                  version.ref = "codeChickenLib"       }
+modularUI            = { group = "com.cleanroommc",               name = "modularui",                       version.ref = "modularUI"            }
+groovyScript         = { group = "com.cleanroommc",               name = "groovyscript",                    version.ref = "groovyScript"         }
+craftTweaker         = { group = "CraftTweaker2",                 name = "CraftTweaker2-MC1120-Main",       version.ref = "craftTweaker"         }
+appliedEnergistics   = { group = "curse.maven",                   name = "ae2-extended-life-570458",        version.ref = "appliedEnergistics"   }
+connectedTexturesMod = { group = "curse.maven",                   name = "ctm-267602",                      version.ref = "connectedTexturesMod" }
+jei                  = { group = "mezz.jei",                      name = "jei_1.12.2",                      version.ref = "jei"                  }
+theOneProbe          = { group = "curse.maven",                   name = "top-245211",                      version.ref = "theOneProbe"          }

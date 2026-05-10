@@ -1,0 +1,32 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+
+.idea/*
+!.idea/inspectionProfiles/
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+.kotlin
+
+# minecraft
+hs_err_pid*
+
+# project
+libs
+logs
