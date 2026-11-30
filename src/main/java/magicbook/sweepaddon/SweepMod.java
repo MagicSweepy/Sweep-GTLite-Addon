@@ -32,5 +32,4 @@ public final class SweepMod {
                 clientSide = "magicbook.sweepaddon.client.ClientProxy",
                 serverSide = "magicbook.sweepaddon.common.CommonProxy")
     public static @UnknownNullability CommonProxy proxy;
-
 }

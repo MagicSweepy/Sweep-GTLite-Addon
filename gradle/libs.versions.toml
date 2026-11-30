@@ -9,7 +9,7 @@ groovyScript         = "1.4.1"           # Groovy Script 1.4.1
 craftTweaker         = "1.12-4.1.20.700" # Craft Tweaker 2 API 4.1.20.700
 appliedEnergistics   = "6302098"         # Applied Energistics 2 UEL 0.56.7
 connectedTexturesMod = "2915363"         # Connected Textures Mod 1.0.2.31
-jei                  = "4.16.1.302"      # Just Enough Items 4.16.1.302
+jei                  = "4.32.0"          # Had Enough Items
 theOneProbe          = "2667280"         # The One Probe 1.4.28
 
 [libraries]
@@ -23,5 +23,5 @@ groovyScript         = { group = "com.cleanroommc",               name = "groovy
 craftTweaker         = { group = "CraftTweaker2",                 name = "CraftTweaker2-MC1120-Main",       version.ref = "craftTweaker"         }
 appliedEnergistics   = { group = "curse.maven",                   name = "ae2-extended-life-570458",        version.ref = "appliedEnergistics"   }
 connectedTexturesMod = { group = "curse.maven",                   name = "ctm-267602",                      version.ref = "connectedTexturesMod" }
-jei                  = { group = "mezz.jei",                      name = "jei_1.12.2",                      version.ref = "jei"                  }
+jei                  = { group = "mezz",                          name = "jei",                             version.ref = "jei"                  }
 theOneProbe          = { group = "curse.maven",                   name = "top-245211",                      version.ref = "theOneProbe"          }
